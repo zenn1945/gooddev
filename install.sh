@@ -53,14 +53,14 @@ add_if_exists "Codex CLI"   "$HOME/.codex"              "commands/claude-code/go
 
 COUNT=${#NAMES[@]}
 if [ "$COUNT" -eq 0 ]; then
-  echo "Tidak ada coding agent populer yang terdeteksi di PC ini."
-  echo "Lihat README.md untuk panduan instalasi manual."
+  echo "No popular coding agents were detected on this machine."
+  echo "See README.md for manual installation instructions."
   exit 0
 fi
 
 SELECTED=()
 for ((i=0; i<COUNT; i++)); do
-  if [ "$i" -eq 0 ]; then SELECTED+=(1); else SELECTED+=(0); fi
+  SELECTED+=(0)
 done
 
 CURSOR=0
@@ -76,10 +76,10 @@ install_selected() {
     fi
   done
   if [ "$installed" -eq 0 ]; then
-    echo "Tidak ada agent yang dipilih. Tidak ada file yang dipasang."
+    echo "No agents selected. Nothing was installed."
   else
     echo ""
-    echo "Selesai! Ketik /gooddev <ide kamu> di coding agent yang sudah terpasang."
+    echo "Done! Run /gooddev <your idea> in your installed coding agent."
   fi
 }
 
@@ -88,7 +88,7 @@ if [ -r /dev/tty ] && [ -w /dev/tty ]; then
   render() {
     printf "\033[2J\033[H" >/dev/tty
     echo "GoodDev Installer (macOS / Linux)" >/dev/tty
-    echo "Panah Atas/Bawah: geser | Spasi: pilih | Enter: install | Q: batal" >/dev/tty
+    echo "Up/Down: move | Space: select | Enter: install | Q: cancel" >/dev/tty
     echo "" >/dev/tty
     for ((i=0; i<COUNT; i++)); do
       local ptr=" "
@@ -121,7 +121,7 @@ if [ -r /dev/tty ] && [ -w /dev/tty ]; then
         ;;
       q|Q)
         echo ""
-        echo "Instalasi dibatalkan."
+        echo "Installation cancelled."
         exit 0
         ;;
     esac

@@ -29,21 +29,18 @@ foreach ($a in $Candidates) {
 }
 
 if ($Detected.Count -eq 0) {
-    Write-Host 'Tidak ada coding agent populer yang terdeteksi di PC ini.' -ForegroundColor Yellow
-    Write-Host 'Lihat README.md untuk panduan instalasi manual.'
+    Write-Host 'No popular coding agents were detected on this machine.' -ForegroundColor Yellow
+    Write-Host 'See README.md for manual installation instructions.'
     return
 }
 
 $Cursor = 0
-$Selected = @()
-for ($i = 0; $i -lt $Detected.Count; $i++) {
-    $Selected += ($i -eq 0)
-}
+$Selected = [bool[]]::new($Detected.Count)
 
 function Render-Menu {
     Clear-Host
-    Write-Host 'GoodDev Installer (Windows PowerShell)' -ForegroundColor Cyan
-    Write-Host 'Panah Atas/Bawah: geser | Spasi: pilih | Enter: install | Q: batal'
+    Write-Host 'GoodDev Installer (Windows PowerShell)' -ForegroundColor Green
+    Write-Host 'Up/Down: move | Space: select | Enter: install | Q: cancel'
     Write-Host ''
     for ($i = 0; $i -lt $Detected.Count; $i++) {
         $ptr = if ($i -eq $Cursor) { '>' } else { ' ' }
@@ -56,46 +53,40 @@ function Render-Menu {
 Render-Menu
 while ($true) {
     $key = [System.Console]::ReadKey($true)
-    switch ($key.Key) {
-        'UpArrow' {
-            $Cursor = ($Cursor - 1 + $Detected.Count) % $Detected.Count
-            Render-Menu
-        }
-        'DownArrow' {
-            $Cursor = ($Cursor + 1) % $Detected.Count
-            Render-Menu
-        }
-        'Spacebar' {
-            $Selected[$Cursor] = -not $Selected[$Cursor]
-            Render-Menu
-        }
-        'Enter' {
-            Write-Host ''
-            $count = 0
-            for ($i = 0; $i -lt $Detected.Count; $i++) {
-                if ($Selected[$i]) {
-                    $agent = $Detected[$i]
-                    $dir = Split-Path -Parent $agent.Target
-                    if (-not (Test-Path $dir)) {
-                        New-Item -ItemType Directory -Force -Path $dir | Out-Null
-                    }
-                    $url = "$BaseUrl/$($agent.Src)"
-                    Invoke-WebRequest -Uri $url -OutFile $agent.Target -UseBasicParsing
-                    Write-Host "[OK] $($agent.Name) -> $($agent.Target)" -ForegroundColor Green
-                    $count++
+    if ($key.Key -eq 'UpArrow') {
+        $Cursor = ($Cursor - 1 + $Detected.Count) % $Detected.Count
+        Render-Menu
+    } elseif ($key.Key -eq 'DownArrow') {
+        $Cursor = ($Cursor + 1) % $Detected.Count
+        Render-Menu
+    } elseif ($key.Key -eq 'Spacebar' -or $key.KeyChar -eq ' ') {
+        $Selected[$Cursor] = -not $Selected[$Cursor]
+        Render-Menu
+    } elseif ($key.Key -eq 'Enter') {
+        Write-Host ''
+        $count = 0
+        for ($i = 0; $i -lt $Detected.Count; $i++) {
+            if ($Selected[$i]) {
+                $agent = $Detected[$i]
+                $dir = Split-Path -Parent $agent.Target
+                if (-not (Test-Path $dir)) {
+                    New-Item -ItemType Directory -Force -Path $dir | Out-Null
                 }
+                $url = "$BaseUrl/$($agent.Src)"
+                Invoke-WebRequest -Uri $url -OutFile $agent.Target -UseBasicParsing
+                Write-Host "[OK] $($agent.Name) -> $($agent.Target)" -ForegroundColor Green
+                $count++
             }
-            if ($count -eq 0) {
-                Write-Host 'Tidak ada agent yang dipilih. Tidak ada file yang dipasang.' -ForegroundColor Yellow
-            } else {
-                Write-Host ''
-                Write-Host 'Selesai! Ketik /gooddev <ide kamu> di coding agent yang sudah terpasang.' -ForegroundColor Cyan
-            }
-            return
         }
-        'Q' {
-            Write-Host "`nInstalasi dibatalkan."
-            return
+        if ($count -eq 0) {
+            Write-Host 'No agents selected. Nothing was installed.' -ForegroundColor Yellow
+        } else {
+            Write-Host ''
+            Write-Host 'Done! Run /gooddev <your idea> in your installed coding agent.' -ForegroundColor Green
         }
+        return
+    } elseif ($key.Key -eq 'Q' -or $key.KeyChar -eq 'q' -or $key.KeyChar -eq 'Q') {
+        Write-Host "`nInstallation cancelled."
+        return
     }
 }
