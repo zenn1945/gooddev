@@ -1,11 +1,18 @@
 <div align="center">
 
-<!-- Hacker Terminal Green Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a06,50:064e3b,100:059669&height=210&section=header&text=GoodDev&fontSize=76&fontColor=4ade80&animation=fadeIn&fontAlignY=40&desc=Research-First%20%E2%80%A2%20Brutally%20Honest%20%E2%80%A2%20Feynman-Simple%20Prompt%20Architect&descSize=16&descAlignY=64&descColor=bbf7d0" alt="GoodDev Banner" width="100%" />
+<!-- Hacker Terminal Header -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,100:052e16&height=6&section=header&animation=twinkling" alt="Top Terminal Bar" width="100%" />
 
-<!-- Animated Typing Subtitle -->
+<br/>
+
+<!-- Big Hacker Typewriter Title -->
 <a href="https://github.com/zenn1945/gooddev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=%2Fgooddev+%3Cyour+idea%3E;Research+First.+Answer+Second.;Explain+Like+Richard+Feynman;Brutally+Honest.+Zero+Yes-Man+Fluff.;Optimal+6-Element+Coding+Prompts" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=54&duration=2200&pause=2500&color=4ADE80&center=true&vCenter=true&width=720&height=78&lines=%3E_GoodDev;%3E_GoodDev_" alt="GoodDev Typewriter Title" />
+</a>
+
+<!-- Hacker Typewriter Subtitle -->
+<a href="https://github.com/zenn1945/gooddev">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2400&pause=900&color=22C55E&center=true&vCenter=true&width=760&height=42&lines=%2Fgooddev+%3Cyour+idea%3E;Research+First.+Answer+Second.;Explain+Like+Richard+Feynman.;Brutally+Honest.+Zero+Yes-Man+Fluff.;Optimal+6-Element+Coding+Prompts." alt="GoodDev Typewriter Subtitle" />
 </a>
 
 <br/>
