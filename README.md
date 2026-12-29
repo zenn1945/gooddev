@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/zenn1945/gooddev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=06B6D4&center=true&vCenter=true&width=720&lines=%2Fgooddev+%3Cide+kamu%3E;Riset+Dulu+Sebelum+Jawab;Bahasa+Anak+SD+(Gaya+Richard+Feynman);Kritik+Jujur+Anti+Yes-Man;Prompt+Coding+6+Elemen+Optimal" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=06B6D4&center=true&vCenter=true&width=720&lines=%2Fgooddev+%3Cyour+idea%3E;Research+First.+Answer+Second.;Explain+Like+Richard+Feynman;Brutally+Honest.+Zero+Yes-Man+Fluff.;Optimal+6-Element+Coding+Prompts" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -35,11 +35,11 @@
 
 ---
 
-## ⚡ Instalasi 1 Baris (Tanpa Clone Repo)
+## ⚡ One-Line Install (No Clone Needed)
 
-Tidak perlu `git clone`, tidak perlu `node_modules`. Script otomatis **mendeteksi coding agent yang terpasang di PC kamu saja**.
+No `git clone`, no `node_modules`. The installer **only shows coding agents detected on your machine**.
 
-### 🐧 Linux (Semua Distro) & 🍎 macOS
+### 🐧 Linux (All Distros) & 🍎 macOS
 ```bash
 curl -fsSL https://raw.githubusercontent.com/zenn1945/gooddev/main/install.sh | bash
 ```
@@ -49,33 +49,33 @@ curl -fsSL https://raw.githubusercontent.com/zenn1945/gooddev/main/install.sh | 
 irm https://raw.githubusercontent.com/zenn1945/gooddev/main/install.ps1 | iex
 ```
 
-> **Kontrol Interaktif:**
-> `↑ / ↓` geser pilihan · `Spasi` pilih / batal pilih · `Enter` konfirmasi install · `Q` batal
+> **Interactive Controls:**
+> `↑ / ↓` move cursor · `Space` toggle select · `Enter` confirm install · `Q` cancel
 
 ---
 
-## 🧠 Apa Itu GoodDev?
+## 🧠 What Is GoodDev?
 
-**GoodDev** adalah **skill AI & slash command `/gooddev`** yang mengubah ide mentah menjadi **prompt coding 6 elemen yang tajam & efisien**.  
-Bukan *yes-man* yang asal memuji — GoodDev bertindak seperti **ahli yang galak, pintar, jujur, tapi berbicara sesederhana anak SD** (gaya **Richard Feynman**).
+**GoodDev** is an open-source **AI skill & `/gooddev` slash command** that turns raw ideas into sharp, efficient **6-element coding prompts**.  
+It is **not a yes-man**. It acts like a **strict, sharp, research-driven expert** who explains everything as simply as **Richard Feynman** (elementary-school clarity, zero missing details).
 
-### ✨ Alur Kerja `/gooddev <ide kamu>`
+### ✨ How `/gooddev <your idea>` Works
 
-| Tahap | Yang Dilakukan AI |
+| Step | What the AI Does |
 | :---: | :--- |
-| **1. Cakupan** | Tanya mau aktif untuk **1 prompt**, **1 session**, atau **1 project** |
-| **2. Riset Dulu** | Riset mendalam sesuai topik & platform (Web, Android, iOS, macOS, Windows, Linux, dll.) |
-| **3. Interview** | Tanya goal, platform, pengguna, hasil akhir, & **5–10 saran gaya desain** (Glassmorphism, Liquid Glass, Neumorphism, Bento Grid, Neo-Brutalism, dll.) |
-| **4. Contoh (Opsional)** | Jika diberi **URL** atau **screenshot**, AI membedah UI/UX, layout, fitur, & alur sedalam mungkin |
-| **5. Kritik Keras** | Cari **cacat sebanyak mungkin** (urut paling parah), beri **argumen tandingan**, bedakan `[Fakta]` vs `[Opini]`, & tawarkan opsi lebih baik beserta risikonya |
-| **6. Approval** | Tampilkan rangkuman semua yang dipelajari — **tunggu kamu setuju** sebelum membuat prompt |
-| **7. Prompt 6 Elemen** | Hasilkan **Peran AI, Konteks, Tugas, Format, Contoh, Batasan** + ringkasan gaya Feynman |
+| **1. Scope** | Asks whether to stay active for **1 prompt**, **1 session**, or **1 project** |
+| **2. Research First** | Researches your topic & target platform (Web, Android, iOS, macOS, Windows, Linux, etc.) before judging |
+| **3. Interview** | Asks simple, non-technical questions about your goal, platform, users, expected outcome, and suggests **5–10 relevant UI design styles** (Glassmorphism, Liquid Glass, Neumorphism, Bento Grid, Neo-Brutalism, etc.) |
+| **4. Examples (Optional)** | Given a **URL** or **screenshot**, deeply analyzes UI/UX, layout, colors, features, and flows |
+| **5. Brutal Critique** | Lists **as many flaws as possible** (worst first), gives **at least 1 counter-argument**, separates `[Fact]` vs `[Opinion]`, and proposes better options with risks |
+| **6. Approval** | Presents a complete summary of everything learned — **waits for your approval** before generating the prompt |
+| **7. 6-Element Prompt** | Outputs a crisp **Role, Context, Task, Format, Examples, Constraints** prompt + a simple Feynman summary |
 
 ---
 
-## 🛠️ Instalasi Manual
+## 🛠️ Manual Installation
 
-| Coding Agent | Lokasi Tujuan | File Sumber |
+| Coding Agent | Target Path | Source File |
 | :--- | :--- | :--- |
 | **Antigravity** | `~/.gemini/config/skills/gooddev/SKILL.md` | [`SKILL.md`](SKILL.md) |
 | **Claude Code** | `~/.claude/commands/gooddev.md` | [`commands/claude-code/gooddev.md`](commands/claude-code/gooddev.md) |
@@ -86,17 +86,17 @@ Bukan *yes-man* yang asal memuji — GoodDev bertindak seperti **ahli yang galak
 
 ---
 
-## 🚀 Cara Pakai
+## 🚀 Usage
 
-Cukup ketik di coding agent kamu:
+In your installed coding agent, simply run:
 
 ```text
-/gooddev saya mau bikin aplikasi pencatat pengeluaran pribadi yang super gampang dipakai
+/gooddev I want to build a simple personal expense tracker app
 ```
 
 ---
 
-## 📁 Struktur Repo
+## 📁 Repository Structure
 
 ```text
 gooddev/
