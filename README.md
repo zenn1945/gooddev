@@ -1,34 +1,34 @@
 <div align="center">
 
-<!-- Elegant Slate-to-Sapphire Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=210&section=header&text=GoodDev&fontSize=76&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Research-First%20%E2%80%A2%20Brutally%20Honest%20%E2%80%A2%20Feynman-Simple%20Prompt%20Architect&descSize=16&descAlignY=64&descColor=bae6fd" alt="GoodDev Banner" width="100%" />
+<!-- Hacker Terminal Green Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a06,50:064e3b,100:059669&height=210&section=header&text=GoodDev&fontSize=76&fontColor=4ade80&animation=fadeIn&fontAlignY=40&desc=Research-First%20%E2%80%A2%20Brutally%20Honest%20%E2%80%A2%20Feynman-Simple%20Prompt%20Architect&descSize=16&descAlignY=64&descColor=bbf7d0" alt="GoodDev Banner" width="100%" />
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/zenn1945/gooddev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=%2Fgooddev+%3Cyour+idea%3E;Research+First.+Answer+Second.;Explain+Like+Richard+Feynman;Brutally+Honest.+Zero+Yes-Man+Fluff.;Optimal+6-Element+Coding+Prompts" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=%2Fgooddev+%3Cyour+idea%3E;Research+First.+Answer+Second.;Explain+Like+Richard+Feynman;Brutally+Honest.+Zero+Yes-Man+Fluff.;Optimal+6-Element+Coding+Prompts" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Cohesive Badges -->
+<!-- Cohesive Hacker Green Badges -->
 <p>
   <a href="https://github.com/zenn1945/gooddev/stargazers">
-    <img src="https://img.shields.io/github/stars/zenn1945/gooddev?style=for-the-badge&logo=github&color=2563eb&labelColor=0f172a" alt="Stars" />
+    <img src="https://img.shields.io/github/stars/zenn1945/gooddev?style=for-the-badge&logo=github&color=16a34a&labelColor=050a06" alt="Stars" />
   </a>
   <a href="https://github.com/zenn1945/gooddev/blob/main/LICENSE">
-    <img src="https://img.shields.io/badge/License-MIT-0284c7?style=for-the-badge&labelColor=0f172a" alt="License MIT" />
+    <img src="https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge&labelColor=050a06" alt="License MIT" />
   </a>
-  <img src="https://img.shields.io/badge/Zero_Dependencies-100%25-3b82f6?style=for-the-badge&labelColor=0f172a" alt="Zero Dependencies" />
-  <img src="https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-38bdf8?style=for-the-badge&labelColor=0f172a" alt="Supported OS" />
+  <img src="https://img.shields.io/badge/Zero_Dependencies-100%25-16a34a?style=for-the-badge&labelColor=050a06" alt="Zero Dependencies" />
+  <img src="https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-22c55e?style=for-the-badge&labelColor=050a06" alt="Supported OS" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Antigravity-Ready-1d4ed8?style=flat-square&labelColor=0f172a" alt="Antigravity" />
-  <img src="https://img.shields.io/badge/Claude%20Code-Ready-1d4ed8?style=flat-square&labelColor=0f172a" alt="Claude Code" />
-  <img src="https://img.shields.io/badge/OpenCode-Ready-1d4ed8?style=flat-square&labelColor=0f172a" alt="OpenCode" />
-  <img src="https://img.shields.io/badge/Cursor-Ready-1d4ed8?style=flat-square&labelColor=0f172a" alt="Cursor" />
-  <img src="https://img.shields.io/badge/Windsurf-Ready-1d4ed8?style=flat-square&labelColor=0f172a" alt="Windsurf" />
-  <img src="https://img.shields.io/badge/Codex%20CLI-Ready-1d4ed8?style=flat-square&labelColor=0f172a" alt="Codex CLI" />
+  <img src="https://img.shields.io/badge/Antigravity-Ready-15803d?style=flat-square&labelColor=050a06" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/Claude%20Code-Ready-15803d?style=flat-square&labelColor=050a06" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/OpenCode-Ready-15803d?style=flat-square&labelColor=050a06" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/Cursor-Ready-15803d?style=flat-square&labelColor=050a06" alt="Cursor" />
+  <img src="https://img.shields.io/badge/Windsurf-Ready-15803d?style=flat-square&labelColor=050a06" alt="Windsurf" />
+  <img src="https://img.shields.io/badge/Codex%20CLI-Ready-15803d?style=flat-square&labelColor=050a06" alt="Codex CLI" />
 </p>
 
 </div>
@@ -115,10 +115,10 @@ gooddev/
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Made_with_Honesty-by_zenn1945-2563eb?style=for-the-badge&labelColor=0f172a" alt="Made by zenn1945" />
+<img src="https://img.shields.io/badge/Made_with_Honesty-by_zenn1945-16a34a?style=for-the-badge&labelColor=050a06" alt="Made by zenn1945" />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=110&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a06,50:064e3b,100:059669&height=110&section=footer" alt="Footer" width="100%" />
 
 </div>
